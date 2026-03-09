@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Open New Window Example</title>
+
+<script>
+function openNewWindow() {
+
+  let newWindow = window.open("", "ChildWindow", "width=500,height=400");
+
+  newWindow.document.write(`
+    <html>
+    <head>
+      <title>New Window</title>
+      <style>
+        body { font-family: Arial; padding:20px; }
+        input { margin:10px 0; padding:5px; }
+      </style>
+    </head>
+
+    <body>
+
+      <h2>This is the Child Window</h2>
+
+      <label>Enter Name:</label><br>
+      <input type="text" placeholder="Type here"><br>
+
+      <button onclick="alert('Button clicked!')">Submit</button>
+
+      <h3>Items List</h3>
+      <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+      </ul>
+
+    </body>
+    </html>
+  `);
+
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Main Page</h2>
+
+<button onclick="openNewWindow()">Open New Window</button>
+
+</body>
+</html>
